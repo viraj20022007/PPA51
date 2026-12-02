@@ -1,0 +1,44 @@
+
+class Base
+{
+    public int A,B;
+
+   
+     public Base()
+    {
+        System.out.println("inside the base consrtuctor");
+    }
+    public void Fun()
+    {
+        System.out.println("inside base fun");
+    }
+
+}
+
+class Derived extends Base     // class Derived : public base (in c++)
+{
+    public int X,Y;
+
+    public Derived()
+    {
+        System.out.println("inside the derived constructor");    
+    }
+    public void Gun()
+    {
+        System.out.println("inside derived gun");
+
+    }
+}
+
+class Singlelevel
+{
+    public static void main(String A[])
+    {
+        System.out.println("inside  main method");
+
+        Derived dobj = new Derived();
+
+        dobj.Fun();
+        dobj.Gun();
+    }
+}
